@@ -23,7 +23,7 @@ Built to showcase capabilities relevant to **wearable health technology companie
 - ✅ **Time Series Forecasting**: LSTM (Deep Learning), Linear Regression, Moving Average
 - ✅ **Multi-modal features**: HR, HRV, BP, Temperature, SpO2, Respiratory Rate
 - ✅ **Explainable AI**: SHAP analysis for feature importance
-- ✅ **Production-ready** code structure
+- ✅ Clear project layout (personal study project)
 
 ## 📊 Dataset
 
@@ -219,7 +219,7 @@ This project demonstrates:
 ✅ **Time series forecasting** (predictive health monitoring with LSTM)  
 ✅ **Deep learning** (LSTM neural networks for sequential data)  
 ✅ **Explainable AI** (SHAP for interpretability)  
-✅ **Production-ready** code structure  
+✅ Clear project layout (personal study project)  
 ✅ **Real-world health data** processing
 
 ## 🛠️ Technologies
